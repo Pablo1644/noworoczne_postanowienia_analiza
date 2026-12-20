@@ -1,4 +1,4 @@
-# Analiza-postanowie-noworocznych-PL-
+# Analiza postanowień noworocznych
 Analiza postanowień noworocznych z wykorzystaniem Pythona. Podstawy LDA.
 ## Cel projektu
 Celem projektu było rozwinięcie umiejętności analizy danych w Pythonie, oraz nauczenie się podstaw LDA.
