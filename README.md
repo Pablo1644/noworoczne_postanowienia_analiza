@@ -23,5 +23,4 @@ Dane do projektu oraz część z pytań zostało zaczerpniętych od <b>KajoData<
 - Najpopularniejszą kategorią jest "Personal Growth" co jest przewidywalną najpopularniejszą kategorią postanowień noworocznych. </br>
 - Rozkład płci jest 50/50, więc ten aspekt nie miał wpływu na analizę.
 
-#### Dokument stanowi całość dzieki komentarzom do poszczególnych zagadnień. Dzięki temu użytkownik może na bieżąco otrzymywać interpretacje wyników / wykresów.
-#### Analizując wyniki (outputy) programu użytkownik ma możliwość zrozumienia danych od ogółu do szczegółu.
+#### Dokument stanowi całość dzieki komentarzom do poszczególnych zagadnień. Dzięki temu użytkownik może na bieżąco otrzymywać interpretacje wyników / wykresów. Analizując wyniki (outputy) programu użytkownik ma możliwość zrozumienia danych od ogółu do szczegółu.
